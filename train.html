@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>列車資訊顯示系統｜Wei 後台設計作品集</title>
+<meta name="description" content="用泳道看月台、用列表找車次，同時掌握誤點並控制廣播。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Noto+Sans+TC:wght@300..900&display=swap">
+<link rel="stylesheet" href="style.css?v=943f0580">
+</head>
+<body>
+<header><a href="index.html">Wei，UI/UX 設計師</a><nav><a href="index.html#work" aria-current=page>作品</a><a href="about.html">關於我</a><a href="#contact">聯絡</a></nav></header>
+<main>
+<article class="case">
+<h1>列車資訊<br>顯示系統</h1>
+<p class="lead">用泳道看月台、用列表找車次，同時掌握誤點並控制廣播。</p>
+<dl class="meta"><div><dt>類型</dt><dd>車站營運後台</dd></div><div><dt>範圍</dt><dd>32 個畫面</dd></div><div><dt>時間</dt><dd>2025</dd></div><div><dt>工具</dt><dd>Figma</dd></div><div><dt>我的角色</dt><dd>獨立負責 UI/UX 設計</dd></div></dl>
+<div class="plate"><a class="scr" href="img/train/lane.webp" target="_blank" rel="noopener"><img src="img/train/lane.webp" width="1865" height="1042" alt="行車訊息管理的泳道檢視：每個月台一列，車次以卡片依序排列"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p><section class="txt"><h2>專案背景</h2><p>給中心端和車站的站務人員使用。客戶原本的系統太舊，想要改版，也希望確保資訊送達各車站。</p></section>
+<section class="txt"><h2>泳道：看月台</h2><p>每個月台一列，車次依序排開。哪一個月台有狀況，不必讀表格就看得到。</p></section>
+<section class="txt"><h2>列表：找車次</h2><p>可依車站、車次、車種和準誤狀態查詢，並排比對表定與實際時間。</p></section>
+<div class="plate"><a class="scr" href="img/train/list.webp" target="_blank" rel="noopener"><img src="img/train/list.webp" width="1857" height="1034" alt="行車訊息管理的列表檢視，誤點車次以黃底標示，重要車次可釘選" loading="lazy"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p>
+<h2 class="sub">異常要先被看見</h2>
+<figure class="zoom pic"><img src="img/train/z1.webp" width="840" height="485" alt="泳道局部：誤點車次為黃色，發車時間未定的月台為紅色" loading="lazy"><figcaption>誤點的車次變黃，發車時間未定時整個月台變紅。準誤狀態同時寫成文字，不只靠顏色分辨。</figcaption></figure>
+<figure class="zoom pic"><img src="img/train/z2.webp" width="984" height="566" alt="畫面下方固定列：停駛與開車時間未定的車次" loading="lazy"><figcaption>停駛和開車時間未定的車次固定在畫面下方，捲動月台時也不會漏看。宣導廣播和停止播放留在左側。</figcaption></figure>
+<section class="flow one"><h2>建立一個車次</h2><div class="after"><ol style="--n:4"><li>填車次資料</li><li>選停靠站</li><li>填行駛時間</li><li>確認並通知車站</li></ol></div></section>
+<figure class="half"><div class="plate"><a class="scr" href="img/train/stops.webp" target="_blank" rel="noopener"><img src="img/train/stops.webp" width="1855" height="1036" alt="停靠站選擇畫面，車站依縣市與路線順序排列" loading="lazy"></a></div><figcaption>停靠站依地區和縣市排列，可以逐站點選、整個縣市全選，或直接設為各站皆停。</figcaption></figure>
+<figure class="half"><div class="plate"><a class="scr" href="img/train/confirm.webp" target="_blank" rel="noopener"><img src="img/train/confirm.webp" width="1867" height="1048" alt="確認建立車次的對話框" loading="lazy"></a></div><figcaption>送出前說清楚後果：哪些車次不會同步，發布後會通知哪些車站。</figcaption></figure>
+<h2 class="sub">看板、廣播與設備</h2>
+<figure class="half"><div class="plate"><a class="scr" href="img/train/led.webp" target="_blank" rel="noopener"><img src="img/train/led.webp" width="1857" height="1045" alt="LED 節慶圖片設定畫面，依看板尺寸分區上傳" loading="lazy"></a></div><figcaption>節慶圖片依看板類型和尺寸分區上傳，尺寸與檔案格式直接標在旁邊。</figcaption></figure>
+<figure class="half"><div class="plate"><a class="scr" href="img/train/tts.webp" target="_blank" rel="noopener"><img src="img/train/tts.webp" width="1860" height="1038" alt="AI 文字轉語音對話框，可調整國語與英語的語速和音高" loading="lazy"></a></div><figcaption>廣播可以輸入文字產生語音，國語和英語並排調整語速、音高，存檔前先試聽。</figcaption></figure>
+<div class="plate"><a class="scr" href="img/train/dash.webp" target="_blank" rel="noopener"><img src="img/train/dash.webp" width="1854" height="1036" alt="儀表板：介接服務狀態與各區營運處設備異常數" loading="lazy"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p>
+<section class="txt"><h2>設備狀態總覽</h2><p>先看介接服務是否正常，再看各營運處哪一類設備出問題，展開後往下追。</p></section>
+<section class="txt"><h2>操作引導</h2><p>功能多，所以在畫面上直接逐步說明，隨時可以從右側選單重新開啟。</p></section>
+<section class="txt"><h2>字級切換</h2><p>頁首固定提供大、中、小三種字級，依閱讀需要切換。</p></section>
+</article>
+<nav class="next" aria-label="其他案例"><a href="exam.html"><span>下一個作品</span><b>試務管理系統 →</b><span>場次、報名審查、座位、監考人員和成績，都在同一套後台處理。</span></a><a href="index.html#work">回到所有作品</a></nav>
+</main>
+<footer id="contact"><p>想聊聊職缺，寫信給我</p><a href="mailto:bin2dy14@gmail.com">bin2dy14@gmail.com</a></footer>
+</body>
+</html>

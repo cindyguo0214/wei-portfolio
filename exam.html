@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>試務管理系統｜Wei 後台設計作品集</title>
+<meta name="description" content="場次、報名審查、座位、監考人員和成績，都在同一套後台處理。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Noto+Sans+TC:wght@300..900&display=swap">
+<link rel="stylesheet" href="style.css?v=943f0580">
+</head>
+<body>
+<header><a href="index.html">Wei，UI/UX 設計師</a><nav><a href="index.html#work" aria-current=page>作品</a><a href="about.html">關於我</a><a href="#contact">聯絡</a></nav></header>
+<main>
+<article class="case">
+<h1>試務管理系統</h1>
+<p class="lead">場次、報名審查、座位、監考人員和成績，都在同一套後台處理。</p>
+<dl class="meta"><div><dt>類型</dt><dd>考試營運後台</dd></div><div><dt>範圍</dt><dd>52 個畫面</dd></div><div><dt>時間</dt><dd>2025</dd></div><div><dt>工具</dt><dd>Figma</dd></div><div><dt>我的角色</dt><dd>獨立負責 UI/UX 設計</dd></div></dl>
+<div class="plate"><a class="scr" href="img/exam/sessions.webp" target="_blank" rel="noopener"><img src="img/exam/sessions.webp" width="1618" height="1144" alt="場次管理列表，顯示場次狀態與審核狀態"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p><section class="txt"><h2>專案背景</h2><p>給考試主辦單位的工作人員使用。他們定期舉辦考試，需要一套系統把試務工作整合在一起。</p></section>
+<section class="txt"><h2>以場次為中心</h2><p>報名、座位、人員和成績都掛在場次底下，進入後標題旁會標出目前是哪一場。</p></section>
+<section class="txt"><h2>用狀態推進工作</h2><p>場次狀態和審核狀態分成兩欄，看得出工作做到哪裡、卡在哪一關。</p></section>
+<section class="flow one"><h2>一場考試的主要工作</h2><div class="after"><ol style="--n:6"><li>新增場次</li><li>審核場次</li><li>審查報名</li><li>安排座位</li><li>分派人員</li><li>管理成績</li></ol></div></section>
+<figure class="half"><div class="plate"><a class="scr" href="img/exam/dates.webp" target="_blank" rel="noopener"><img src="img/exam/dates.webp" width="1617" height="1155" alt="新增場次的日期設定步驟" loading="lazy"></a></div><figcaption>新增場次分成三步。報名、撤銷、異動和查詢等日期集中在同一步，方便對照先後。</figcaption></figure>
+<figure class="half"><div class="plate"><a class="scr" href="img/exam/review.webp" target="_blank" rel="noopener"><img src="img/exam/review.webp" width="1619" height="1143" alt="報名資料審查列表，姓名與身分證字號已遮蔽" loading="lazy"></a></div><figcaption>AI 與人工審核的結果列在同一張表，可依審核狀態篩選。</figcaption></figure>
+<h2 class="sub">介面細節</h2>
+<figure class="zoom pic"><img src="img/exam/z1.webp" width="720" height="530" alt="場次列表局部：狀態與可用操作" loading="lazy"><figcaption>操作隨狀態改變：暫存時可以修改或刪除，審核成功後只剩確認。</figcaption></figure>
+<figure class="zoom pic"><img src="img/exam/z2.webp" width="618" height="455" alt="報名審查局部：審核狀態與未通過項目" loading="lazy"><figcaption>標籤區分 AI 通過和人工通過；沒通過時，旁邊直接寫出是哪一項有問題。</figcaption></figure>
+<div class="plate"><a class="scr" href="img/exam/staff.webp" target="_blank" rel="noopener"><img src="img/exam/staff.webp" width="1618" height="1145" alt="場次人員管理畫面，員工編號與姓名已遮蔽" loading="lazy"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p>
+<section class="txt"><h2>人員分派</h2><p>上方先看各職能還缺幾人，下方再依考場、大樓和教室逐一安排，也可以自動分派。</p></section>
+<section class="txt"><h2>座位圖</h2><p>座位照教室實際的講台和門口位置排列，安排時就像看著現場。</p></section>
+<section class="txt"><h2>特殊需求</h2><p>考生的特殊身分和考場的無障礙設施顯示在同一個視窗，排座位時直接對照。</p></section>
+<figure class="half"><div class="plate"><a class="scr" href="img/exam/seat.webp" target="_blank" rel="noopener"><img src="img/exam/seat.webp" width="1623" height="1143" alt="手動安排座位視窗，考生姓名與身分證字號已遮蔽" loading="lazy"></a></div><figcaption>依序選大樓、樓層和教室，再從座位圖點選位置。</figcaption></figure>
+<figure class="half"><div class="plate"><a class="scr" href="img/exam/room.webp" target="_blank" rel="noopener"><img src="img/exam/room.webp" width="1625" height="1147" alt="教室座位圖設定視窗" loading="lazy"></a></div><figcaption>先輸入欄數、列數、門和講台位置，再產生座位圖。</figcaption></figure>
+</article>
+<nav class="next" aria-label="其他案例"><a href="otc.html"><span>下一個作品</span><b>交易備援系統 →</b><span>盤前檢查、行情、下單與委託查詢，都在同一套備援介面完成。</span></a><a href="index.html#work">回到所有作品</a></nav>
+</main>
+<footer id="contact"><p>想聊聊職缺，寫信給我</p><a href="mailto:bin2dy14@gmail.com">bin2dy14@gmail.com</a></footer>
+</body>
+</html>

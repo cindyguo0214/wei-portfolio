@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交易備援系統｜Wei 後台設計作品集</title>
+<meta name="description" content="盤前檢查、行情、下單與委託查詢，都在同一套備援介面完成。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Noto+Sans+TC:wght@300..900&display=swap">
+<link rel="stylesheet" href="style.css?v=943f0580">
+</head>
+<body>
+<header><a href="index.html">Wei，UI/UX 設計師</a><nav><a href="index.html#work" aria-current=page>作品</a><a href="about.html">關於我</a><a href="#contact">聯絡</a></nav></header>
+<main>
+<article class="case">
+<h1>交易備援系統</h1>
+<p class="lead">盤前檢查、行情、下單與委託查詢，都在同一套備援介面完成。</p>
+<dl class="meta"><div><dt>類型</dt><dd>金融交易後台</dd></div><div><dt>範圍</dt><dd>儀表板、行情、下單、查詢</dd></div><div><dt>時間</dt><dd>2026</dd></div><div><dt>工具</dt><dd>Figma、Claude Design</dd></div><div><dt>我的角色</dt><dd>獨立負責 UI/UX 設計</dd></div></dl>
+<div class="plate"><a class="scr" href="img/otc/dash.webp" target="_blank" rel="noopener"><img src="img/otc/dash.webp" width="1884" height="984" alt="儀表板：交易筆數、備援切換次數、盤前準備、自我檢測、即時監控與公告"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p><section class="txt"><h2>專案背景</h2><p>給交易員使用的備用系統。平常的交易系統無法使用時，才會切換到這一套。</p></section>
+<section class="txt"><h2>先確認能不能交易</h2><p>儀表板把盤前準備、系統檢測和緊急公告放在一起，開盤前先看這一頁。</p></section>
+<section class="txt"><h2>同一套買賣顏色</h2><p>行情、下單和查詢都用紅色代表買、綠色代表賣，並附上文字，換頁也不用重新適應。</p></section>
+<h2 class="sub">異常直接指出來</h2>
+<figure class="zoom pic"><img src="img/otc/z1.webp" width="920" height="280" alt="盤前準備區塊，行情檔連線異常以紅框標示" loading="lazy"><figcaption>標題先寫出有幾項異常，出問題的項目再用紅框標示，並寫明原因。</figcaption></figure>
+<figure class="zoom pic"><img src="img/otc/z2.webp" width="920" height="280" alt="自我檢測區塊，四項服務正常" loading="lazy"><figcaption>每項服務都顯示回應時間。系統每 5 分鐘自動檢測，也可以手動重新檢測。</figcaption></figure>
+<div class="plate"><a class="scr" href="img/otc/order.webp" target="_blank" rel="noopener"><img src="img/otc/order.webp" width="1902" height="755" alt="委託下單畫面：上方為下單表單與報價，下方為委託清單，帳號與券商代號已遮蔽" loading="lazy"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p>
+<section class="txt"><h2>一頁完成下單</h2><p>填單、看報價和確認委託結果都在同一頁，送出後不用切換畫面追蹤。</p></section>
+<section class="txt"><h2>速報列</h2><p>最新一筆委託的狀態固定顯示在清單上方，不用在表格裡找。</p></section>
+<section class="txt"><h2>多筆委託</h2><p>除了逐筆填寫，也可以一次匯入多筆。清單可以依委託單號搜尋並匯出。</p></section>
+<h2 class="sub">下單細節</h2>
+<figure class="zoom pic"><img src="img/otc/z3.webp" width="840" height="226" alt="下單表單局部：買進 F1、賣出 F2" loading="lazy"><figcaption>買進和賣出用顏色、文字和快捷鍵三種方式區分，降低按錯的機會。</figcaption></figure>
+<figure class="zoom pic"><img src="img/otc/z4.webp" width="840" height="226" alt="委託清單局部：委託狀態與刪除按鈕" loading="lazy"><figcaption>只有委託中和部分成交的單會出現刪除按鈕，已結束的單不會誤按。</figcaption></figure>
+<figure class="half"><div class="plate"><a class="scr" href="img/otc/quote.webp" target="_blank" rel="noopener"><img src="img/otc/quote.webp" width="1920" height="885" alt="行情列表，暫停交易的股票整列變淡" loading="lazy"></a></div><figcaption>行情列表把報買、報賣和成交分組。暫停交易的股票整列變淡，並加上標籤。</figcaption></figure>
+<figure class="half"><div class="plate"><a class="scr" href="img/otc/panel.webp" target="_blank" rel="noopener"><img src="img/otc/panel.webp" width="595" height="390" alt="下單頁右側的單一股票報價" loading="lazy"></a></div><figcaption>下單頁右側只留這一檔股票的報價，填價格時可以直接對照。</figcaption></figure>
+<div class="plate"><a class="scr" href="img/otc/query.webp" target="_blank" rel="noopener"><img src="img/otc/query.webp" width="1902" height="740" alt="委託與成交查詢畫面，帳號與券商名稱已遮蔽" loading="lazy"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p>
+<section class="txt"><h2>委託與成交分開查</h2><p>兩種紀錄用頁籤切換，頁籤上直接顯示筆數。</p></section>
+<section class="txt"><h2>先看重點，再展開</h2><p>列表只放常用欄位，點擊任一列再展開詳情。</p></section>
+<section class="txt"><h2>四種狀態</h2><p>委託與查詢的 prototype 都準備了有資料、空狀態、載入中和錯誤四種情況。</p></section>
+</article>
+<nav class="next" aria-label="其他案例"><a href="equipment.html"><span>下一個作品</span><b>裝備出入庫管理系統 →</b><span>比較三組配色後，採用穩重、低彩度的橄欖綠，再往下製作 prototype。</span></a><a href="index.html#work">回到所有作品</a></nav>
+</main>
+<footer id="contact"><p>想聊聊職缺，寫信給我</p><a href="mailto:bin2dy14@gmail.com">bin2dy14@gmail.com</a></footer>
+</body>
+</html>

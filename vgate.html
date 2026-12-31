@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>vGate｜Wei 後台設計作品集</title>
+<meta name="description" content="把實驗室的主機、網段和 VPN 權限放在同一套系統，並先指出有風險的項目。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Noto+Sans+TC:wght@300..900&display=swap">
+<link rel="stylesheet" href="style.css?v=943f0580">
+</head>
+<body>
+<header><a href="index.html">Wei，UI/UX 設計師</a><nav><a href="index.html#work" aria-current=page>作品</a><a href="about.html">關於我</a><a href="#contact">聯絡</a></nav></header>
+<main>
+<article class="case">
+<h1>vGate</h1>
+<p class="lead">把實驗室的主機、網段和 VPN 權限放在同一套系統，並先指出有風險的項目。</p>
+<dl class="meta"><div><dt>類型</dt><dd>資產與存取管理</dd></div><div><dt>範圍</dt><dd>30 個畫面</dd></div><div><dt>時間</dt><dd>2026</dd></div><div><dt>工具</dt><dd>Claude Design、Claude</dd></div><div><dt>我的角色</dt><dd>設計與前後端開發</dd></div></dl>
+<div class="plate"><a class="scr" href="img/vgate/dashboard.webp" target="_blank" rel="noopener"><img src="img/vgate/dashboard.webp" width="1920" height="1080" alt="vGate 首頁：資產數量、待處理的風險項目、最近查看與快速入口"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p><section class="txt"><h2>專案背景</h2><p>管理實驗室的主機、網段、虛擬機和 VPN 帳號，給使用實驗室的部門和維運人員使用，用來取代原本的 Excel 台帳。</p></section>
+<section class="txt"><h2>先看風險</h2><p>首頁不只列數字，也把需要處理的項目排在前面，並寫明影響範圍。</p></section>
+<section class="txt"><h2>我做到哪裡</h2><p>從 prototype 一路做到前後端開發。前端用 React，後端用 ASP.NET Core，都由我和 Claude 協作完成。</p></section>
+<section class="flow one"><h2>從設計到開發</h2><div class="after"><ol style="--n:3"><li>分析需求</li><li>用 Claude Design 做 prototype</li><li>用 Claude 開發前後端</li></ol></div></section>
+<h2 class="sub">同一件事，依急迫程度提醒</h2>
+<figure class="zoom pic"><img src="img/vgate/z2.webp" width="1014" height="237" alt="待處理清單局部：VPN 防火牆規則即將到期，剩 11 天" loading="lazy"><figcaption>到期前先用黃色提醒，寫明剩幾天，以及到期後會影響誰。</figcaption></figure>
+<figure class="zoom pic"><img src="img/vgate/z1.webp" width="1014" height="237" alt="待處理清單局部：VPN 防火牆規則已過期 78 天" loading="lazy"><figcaption>過期後轉為紅色，改寫已過期幾天，以及目前可能無法連線的範圍。</figcaption></figure>
+<div class="plate"><a class="scr" href="img/vgate/topology.webp" target="_blank" rel="noopener"><img src="img/vgate/topology.webp" width="1920" height="1187" alt="網路拓樸圖的群組泳道檢視，依網段分組顯示主機、虛擬機與帳號" loading="lazy"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p>
+<section class="txt"><h2>泳道：看一個網段</h2><p>每個網段一列，上面有哪些主機、虛擬機和帳號一眼看完。</p></section>
+<section class="txt"><h2>樹狀：看誰能連到哪</h2><p>從部門、VPN 帳號、網段到主機逐層往下，適合追查權限。</p></section>
+<section class="txt"><h2>狀態不只靠顏色</h2><p>停用的節點用虛線，有問題的加上警示圖示和文字，例如「網段已停用」。</p></section>
+<figure class="half"><div class="plate"><a class="scr" href="img/vgate/tree.webp" target="_blank" rel="noopener"><img src="img/vgate/tree.webp" width="1920" height="1187" alt="網路拓樸圖的分層樹狀檢視" loading="lazy"></a></div><figcaption>樹狀檢視分成部門、VPN 帳號、網段和主機四層。</figcaption></figure>
+<figure class="half"><div class="plate"><a class="scr" href="img/vgate/focus.webp" target="_blank" rel="noopener"><img src="img/vgate/focus.webp" width="1920" height="574" alt="選取 VLAN 30 後，相關節點與連線加亮" loading="lazy"></a></div><figcaption>選取一個節點，只加亮和它相關的連線，並顯示摘要。</figcaption></figure>
+<h2 class="sub">在清單裡直接找到答案</h2>
+<div class="plate"><a class="scr" href="img/vgate/vlan.webp" target="_blank" rel="noopener"><img src="img/vgate/vlan.webp" width="1440" height="994" alt="VLAN 管理清單，展開後顯示網段上的虛擬機與可存取的 VPN 帳號" loading="lazy"></a></div><p class="hint">左右滑動看完整畫面，點圖看原尺寸</p>
+<figure class="half"><div class="plate"><a class="scr" href="img/vgate/ip.webp" target="_blank" rel="noopener"><img src="img/vgate/ip.webp" width="1094" height="360" alt="在 VLAN 清單搜尋 IP 位址，顯示所屬網段" loading="lazy"></a></div><figcaption>輸入一個 IP，就會告訴你它落在哪個網段。</figcaption></figure>
+<figure class="half"><div class="plate"><a class="scr" href="img/vgate/vm-list.webp" target="_blank" rel="noopener"><img src="img/vgate/vm-list.webp" width="1200" height="868" alt="VM 清單，展開一列顯示其上的應用" loading="lazy"></a></div><figcaption>點開一台虛擬機，直接看到上面有哪些應用。</figcaption></figure>
+<h2 class="sub">降低出錯的機會</h2>
+<figure class="zoom pic"><img src="img/vgate/import.webp" width="1033" height="777" alt="匯入預覽：九列資料中三列有錯誤，逐列說明原因" loading="lazy"><figcaption>從 Excel 匯入前先預覽。錯誤逐列說明原因，也能整份複製，貼給填表的人修改。</figcaption></figure>
+<figure class="zoom pic"><img src="img/vgate/cred.webp" width="454" height="393" alt="主機帳密視窗，密碼預設隱藏" loading="lazy"><figcaption>密碼預設隱藏，要有權限才能查看明文，關閉後立即清除。</figcaption></figure>
+<h2 class="sub">依權限調整首頁</h2>
+<figure class="half"><div class="plate"><a class="scr" href="img/vgate/perm-host.webp" target="_blank" rel="noopener"><img src="img/vgate/perm-host.webp" width="1920" height="1075" alt="只有主機權限時的首頁" loading="lazy"></a></div><figcaption>只有主機權限的人，選單和首頁只留下用得到的內容。</figcaption></figure>
+<figure class="half"><div class="plate"><a class="scr" href="img/vgate/perm-none.webp" target="_blank" rel="noopener"><img src="img/vgate/perm-none.webp" width="1920" height="1075" alt="沒有功能權限時的首頁" loading="lazy"></a></div><figcaption>還沒開通功能的人，畫面會說明原因，以及該找誰處理。</figcaption></figure>
+</article>
+<nav class="next" aria-label="其他案例"><a href="train.html"><span>下一個作品</span><b>列車資訊顯示系統 →</b><span>用泳道看月台、用列表找車次，同時掌握誤點並控制廣播。</span></a><a href="index.html#work">回到所有作品</a></nav>
+</main>
+<footer id="contact"><p>想聊聊職缺，寫信給我</p><a href="mailto:bin2dy14@gmail.com">bin2dy14@gmail.com</a></footer>
+</body>
+</html>
